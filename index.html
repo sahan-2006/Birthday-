@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Happy Birthday Chandhu | Magical Celebration</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="thread-line"></div>
+<div class="hanging-lights" id="hangingLights"></div>
+<div class="floating-stars" id="floatingStars"></div>
+<div class="corner-decoration">🎈✨</div>
+<div class="corner-decoration top-right">✨🎂</div>
+
+<!-- STARTUP OVERLAY WITH TIMER -->
+<div id="startupOverlay" class="startup-overlay">
+  <div class="startup-card">
+    <h1>✨ CHANDHU's BIRTHDAY ✨</h1>
+    <div class="startup-timer" id="startupTimer">5</div>
+    <div class="startup-text">🎈 Get ready for the celebration! 🎈</div>
+    <div class="startup-text" style="font-size: 1rem; margin-top: 20px;">❤️ A magical surprise awaits ❤️</div>
+    <div class="startup-text" style="font-size: 0.9rem;">🌟 The most special day of the year 🌟</div>
+  </div>
+</div>
+
+<div class="birthday-container" id="mainContent">
+  <div class="main-card">
+    <!-- Welcome Banner -->
+    <div class="welcome-banner">
+      <h2>🎉 Happy Birthday Chandhu! 🎉</h2>
+      <p>✨ A Celebration of Love, Joy, and Beautiful Memories ✨</p>
+      <div class="birthday-wish">
+        <i class="fas fa-star"></i> May your day be as wonderful as you are! <i class="fas fa-star"></i>
+      </div>
+      <p style="font-size: 0.9rem; margin-top: 8px;">💝 Another year of greatness, laughter, and endless blessings 💝</p>
+    </div>
+
+    <div class="content-flex">
+      <!-- Cake Section -->
+      <div class="cake-section">
+        <div class="cake-container" id="cakeContainer">
+          <div class="candles" id="candleGroup">
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+          </div>
+          <div class="cake">
+            <div class="layer-top"></div>
+            <div class="layer-middle"></div>
+            <div class="layer-bottom"></div>
+          </div>
+          <div class="plate"></div>
+        </div>
+        <button class="cut-btn" id="cutCakeBtn">🎂 Cut the Cake 🎂</button>
+        <div id="timerDisplay" class="timer-text">⏳ Click to start cutting countdown</div>
+        <div id="greetingMessage" class="greeting-message"></div>
+      </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="gallery-section">
+      <div class="gallery-title">
+        <i class="fas fa-heart" style="color:#ff7777"></i> Beautiful Memories of Chandhu <i class="fas fa-heart" style="color:#ff7777"></i>
+      </div>
+      <div class="gallery-container" id="galleryContainer">
+        <img class="gallery-img" id="img1" alt="Memory 1">
+        <img class="gallery-img" id="img2" alt="Memory 2">
+        <img class="gallery-img" id="img3" alt="Memory 3">
+        <img class="gallery-img" id="img4" alt="Memory 4">
+        <img class="gallery-img" id="img5" alt="Memory 5">
+        <img class="gallery-img" id="img6" alt="Memory 6">
+      </div>
+    </div>
+
+    <!-- Inspirational Quote Section -->
+    <div class="quote-section">
+      <div class="quote-text">
+        <i class="fas fa-quote-left"></i> A birthday is not just a celebration of age, 
+        but a celebration of the beautiful soul you are. May your journey ahead be filled 
+        with endless joy, success, and love. <i class="fas fa-quote-right"></i>
+      </div>
+      <div class="quote-author">🌟 With Lots of Love 🌟</div>
+      <div style="margin-top: 12px; font-size: 0.9rem;">
+        🎂 Wishing you all the happiness in the world! 🎂
+      </div>
+    </div>
+
+    <!-- Additional Decorative Message -->
+    <div style="text-align: center; margin-top: 25px; padding: 15px; font-size: 0.9rem; border-top: 1px dashed #ffb347;">
+      <i class="fas fa-gift"></i> May every moment be magical • May every dream come true • You deserve the world! <i class="fas fa-gift"></i>
+    </div>
+  </div>
+</div>
+
+<canvas id="fireworksCanvas"></canvas>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
